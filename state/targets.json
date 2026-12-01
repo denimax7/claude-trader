@@ -1,26 +1,25 @@
 {
-  "date": "2026-11-30",
-  "created": "2026-11-30T20:28:13+00:00",
+  "date": "2026-12-01",
+  "created": "2026-12-01T20:26:46+00:00",
   "model": "claude_lgbm_shallow_dd",
-  "mode": "modelo · preferencia defensa: ITA",
+  "mode": "sin ventaja suficiente para pagar comisiones (score +0.0008 ≤ +0.0020) → benchmark · preferencia defensa: ITA",
   "weights": {
     "ITA": 0.5,
-    "NVDA": 0.5
+    "SPY": 0.5
   },
   "probs": {
-    "NVDA": 0.5821,
-    "SMH": 0.5811,
-    "PLTR": 0.56,
-    "SLV": 0.5355,
-    "GOOGL": 0.5317,
-    "GLD": 0.531,
-    "EWJ": 0.5169,
-    "EEM": 0.5163,
-    "META": 0.5147,
-    "LMT": 0.5144,
-    "XLK": 0.5141,
-    "USO": 0.514
+    "NVDA": 0.5832,
+    "SMH": 0.5778,
+    "PLTR": 0.5664,
+    "GLD": 0.5324,
+    "SLV": 0.5315,
+    "GOOGL": 0.5268,
+    "XLK": 0.5189,
+    "EWJ": 0.5185,
+    "XLI": 0.518,
+    "ITA": 0.517,
+    "IWM": 0.517,
+    "LMT": 0.5168
   },
-  "executed": true,
-  "executed_at": "2026-12-01T14:26:01+00:00"
+  "executed": false
 }
