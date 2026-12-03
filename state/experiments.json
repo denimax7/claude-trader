@@ -630,5 +630,49 @@
       "evaluated_at": "2026-11-30T20:28:07+00:00"
     },
     "last_score": -0.0075
+  },
+  {
+    "name": "r261203_17",
+    "algo": "logit",
+    "features": [
+      "mkt_ret_21",
+      "mkt_sma200_gap",
+      "mkt_vol_21",
+      "rel_bench_21",
+      "ret_126",
+      "ret_21",
+      "ret_5",
+      "volz_21",
+      "xs_rank_21"
+    ],
+    "params": {
+      "C": 1.2604389970360854
+    },
+    "created_by": "investigación",
+    "rationale": "Mutación de r261202_109 encontrada por replay histórico.",
+    "status": "activo",
+    "created": "2026-12-03T05:15:54+00:00",
+    "research": {
+      "n": 100,
+      "score": 0.01670564396200589,
+      "excess_annual": 0.8419644556850969,
+      "t_stat": 2.4419592527455523,
+      "hit": 0.56,
+      "total_ret": 4.766056097642992,
+      "bench_ret": 0.43592371620789994,
+      "max_dd_vs_bench": -0.21548873729145712,
+      "trades_per_period": 0.34
+    },
+    "holdout": {
+      "n": 26,
+      "score": 0.0005276273942779347,
+      "excess_annual": 0.026592420671607907,
+      "t_stat": 0.0521641138838326,
+      "hit": 0.34615384615384615,
+      "total_ret": -0.03291020965140512,
+      "bench_ret": -0.01589856021245728,
+      "max_dd_vs_bench": -0.170805929012961,
+      "trades_per_period": 0.5
+    }
   }
 ]
