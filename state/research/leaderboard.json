@@ -84,53 +84,52 @@
     "created": "2026-11-17T02:02:23+00:00"
   },
   {
-    "key": "4f7962fd18",
-    "name": "r261204_31",
+    "key": "120fabc292",
+    "name": "claude_dd_reversal_logit",
     "origin": "en vivo",
     "exp": {
-      "name": "r261204_31",
+      "name": "claude_dd_reversal_logit",
       "algo": "logit",
       "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "rel_bench_21",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126"
+        "dd_252",
+        "sma200_gap",
+        "ret_10",
+        "rsi_14",
+        "sma20_gap",
+        "ret_5"
       ],
       "params": {
-        "C": 2.6312451878394763
+        "C": 0.3
       }
     },
     "research": {
       "n": 100,
-      "score": 0.014902598080291912,
-      "excess_annual": 0.7510909432467123,
-      "t_stat": 1.7727178982744034,
-      "hit": 0.53,
-      "total_ret": 3.3693792128149456,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.3169546914723922,
-      "trades_per_period": 0.29
+      "score": 0.013894325940558023,
+      "excess_annual": 0.7002740274041244,
+      "t_stat": 2.4438988926037872,
+      "hit": 0.58,
+      "total_ret": 3.8726753779472443,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.315857109497775,
+      "trades_per_period": 0.2
     },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:03:00+00:00",
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:26+00:00",
     "ver": 2,
-    "created": "2026-12-02T05:14:50+00:00",
+    "created": "2026-11-24T02:02:29+00:00",
     "holdout": {
       "n": 26,
-      "score": 0.002451724672309732,
-      "excess_annual": 0.12356692348441049,
-      "t_stat": 0.3366065084049326,
-      "hit": 0.2692307692307692,
-      "total_ret": 0.0297776553619038,
-      "bench_ret": -0.017919105706286298,
-      "max_dd_vs_bench": -0.12154861409703721,
-      "trades_per_period": 0.34615384615384615
+      "score": 0.003858889572036254,
+      "excess_annual": 0.1944880344306272,
+      "t_stat": 0.30364455806884133,
+      "hit": 0.4230769230769231,
+      "total_ret": 0.005294654067091731,
+      "bench_ret": -0.037866760354902884,
+      "max_dd_vs_bench": -0.14498570356689777,
+      "trades_per_period": 0.23076923076923078
     },
-    "holdout_asof": "2026-11-25",
-    "status": "en competición"
+    "holdout_asof": "2026-12-02",
+    "holdout_ver": 2
   },
   {
     "key": "0b413c9274",
@@ -182,6 +181,103 @@
     "status": "en competición"
   },
   {
+    "key": "4f7962fd18",
+    "name": "r261204_31",
+    "origin": "en vivo",
+    "exp": {
+      "name": "r261204_31",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "mkt_vol_21",
+        "rel_bench_21",
+        "ret_126",
+        "ret_5",
+        "xs_rank_126"
+      ],
+      "params": {
+        "C": 2.6312451878394763
+      }
+    },
+    "research": {
+      "n": 100,
+      "score": 0.010651247399899809,
+      "excess_annual": 0.5368228689549503,
+      "t_stat": 1.5853618673996028,
+      "hit": 0.51,
+      "total_ret": 2.3037388187101318,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.26698637482767984,
+      "trades_per_period": 0.34
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:32+00:00",
+    "ver": 2,
+    "created": "2026-12-02T05:14:50+00:00",
+    "holdout": {
+      "n": 26,
+      "score": 0.002451724672309732,
+      "excess_annual": 0.12356692348441049,
+      "t_stat": 0.3366065084049326,
+      "hit": 0.2692307692307692,
+      "total_ret": 0.0297776553619038,
+      "bench_ret": -0.017919105706286298,
+      "max_dd_vs_bench": -0.12154861409703721,
+      "trades_per_period": 0.34615384615384615
+    },
+    "holdout_asof": "2026-11-25",
+    "status": "en competición"
+  },
+  {
+    "key": "10954495b4",
+    "name": "r261107_114",
+    "origin": "en vivo",
+    "exp": {
+      "name": "r261107_114",
+      "algo": "logit",
+      "features": [
+        "dd_252",
+        "mkt_ret_21",
+        "ret_10",
+        "sma200_gap",
+        "volz_21"
+      ],
+      "params": {
+        "C": 0.7720366861168032
+      }
+    },
+    "research": {
+      "n": 100,
+      "score": 0.010588735198406118,
+      "excess_annual": 0.5336722539996683,
+      "t_stat": 2.2887934955197085,
+      "hit": 0.55,
+      "total_ret": 2.703339933122779,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.25399185616862274,
+      "trades_per_period": 0.08
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:23+00:00",
+    "created": "2026-11-07T11:40:55+00:00",
+    "holdout": {
+      "n": 26,
+      "score": 4.615197663618394e-05,
+      "excess_annual": 0.0023260596224636706,
+      "t_stat": 0.004704631048915334,
+      "hit": 0.4230769230769231,
+      "total_ret": -0.06555914414009578,
+      "bench_ret": -0.02661574680022538,
+      "max_dd_vs_bench": -0.2317004298741301,
+      "trades_per_period": 0.15384615384615385
+    },
+    "holdout_asof": "2026-11-12",
+    "status": "en competición",
+    "ver": 2,
+    "holdout_ver": 2
+  },
+  {
     "key": "ff7ec86d6b",
     "name": "r261203_17",
     "origin": "en vivo",
@@ -231,61 +327,6 @@
     },
     "holdout_asof": "2026-11-24",
     "status": "en competición"
-  },
-  {
-    "key": "e3171f8b28",
-    "name": "auto_20261128_2",
-    "origin": "en vivo",
-    "exp": {
-      "name": "auto_20261128_2",
-      "algo": "lgbm",
-      "features": [
-        "dd_252",
-        "ret_10",
-        "sma200_gap",
-        "volz_21",
-        "mkt_ret_21",
-        "mkt_vol_21"
-      ],
-      "params": {
-        "n_estimators": 150,
-        "learning_rate": 0.012185655743381974,
-        "num_leaves": 4,
-        "max_depth": 2,
-        "min_child_samples": 300,
-        "subsample": 0.5492703658724837,
-        "colsample_bytree": 0.6182670087852995,
-        "reg_lambda": 20.0
-      }
-    },
-    "research": {
-      "n": 100,
-      "score": 0.010032148177575344,
-      "excess_annual": 0.5056202681497973,
-      "t_stat": 1.527198531214572,
-      "hit": 0.56,
-      "total_ret": 2.111659407603095,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.20702233321304608,
-      "trades_per_period": 0.28
-    },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:58+00:00",
-    "ver": 2,
-    "created": "2026-12-01T02:03:53+00:00",
-    "holdout": {
-      "n": 26,
-      "score": -0.00408308600091095,
-      "excess_annual": -0.20578753444591186,
-      "t_stat": -0.45668095982718404,
-      "hit": 0.38461538461538464,
-      "total_ret": -0.16435980654226368,
-      "bench_ret": -0.03529358579726183,
-      "max_dd_vs_bench": -0.21286939930548,
-      "trades_per_period": 0.5384615384615384
-    },
-    "holdout_asof": "2026-11-27",
-    "holdout_ver": 2
   },
   {
     "key": "aa28272781",
@@ -426,6 +467,61 @@
     "status": "en competición"
   },
   {
+    "key": "e3171f8b28",
+    "name": "auto_20261128_2",
+    "origin": "en vivo",
+    "exp": {
+      "name": "auto_20261128_2",
+      "algo": "lgbm",
+      "features": [
+        "dd_252",
+        "ret_10",
+        "sma200_gap",
+        "volz_21",
+        "mkt_ret_21",
+        "mkt_vol_21"
+      ],
+      "params": {
+        "n_estimators": 150,
+        "learning_rate": 0.012185655743381974,
+        "num_leaves": 4,
+        "max_depth": 2,
+        "min_child_samples": 300,
+        "subsample": 0.5492703658724837,
+        "colsample_bytree": 0.6182670087852995,
+        "reg_lambda": 20.0
+      }
+    },
+    "research": {
+      "n": 100,
+      "score": 0.008903192474994054,
+      "excess_annual": 0.4487209007397003,
+      "t_stat": 1.5386015329961742,
+      "hit": 0.56,
+      "total_ret": 1.95468993978618,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.221434126321142,
+      "trades_per_period": 0.22
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:31+00:00",
+    "ver": 2,
+    "created": "2026-12-01T02:03:53+00:00",
+    "holdout": {
+      "n": 26,
+      "score": -0.00408308600091095,
+      "excess_annual": -0.20578753444591186,
+      "t_stat": -0.45668095982718404,
+      "hit": 0.38461538461538464,
+      "total_ret": -0.16435980654226368,
+      "bench_ret": -0.03529358579726183,
+      "max_dd_vs_bench": -0.21286939930548,
+      "trades_per_period": 0.5384615384615384
+    },
+    "holdout_asof": "2026-11-27",
+    "holdout_ver": 2
+  },
+  {
     "key": "be5e29a92b",
     "name": "claude_lgbm_shallow_nomkt",
     "origin": "en vivo",
@@ -453,67 +549,19 @@
     },
     "research": {
       "n": 100,
-      "score": 0.009180512266153375,
-      "excess_annual": 0.46269781821413014,
-      "t_stat": 1.5532069633627419,
-      "hit": 0.54,
-      "total_ret": 1.9533119494800104,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.2712557888113396,
-      "trades_per_period": 0.38
+      "score": 0.008652198798913545,
+      "excess_annual": 0.4360708194652426,
+      "t_stat": 1.9090854429340287,
+      "hit": 0.61,
+      "total_ret": 2.093741106609444,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.2796366748343857,
+      "trades_per_period": 0.26
     },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:56+00:00",
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:29+00:00",
     "ver": 2,
     "created": "2026-11-24T02:02:32+00:00"
-  },
-  {
-    "key": "120fabc292",
-    "name": "claude_dd_reversal_logit",
-    "origin": "en vivo",
-    "exp": {
-      "name": "claude_dd_reversal_logit",
-      "algo": "logit",
-      "features": [
-        "dd_252",
-        "sma200_gap",
-        "ret_10",
-        "rsi_14",
-        "sma20_gap",
-        "ret_5"
-      ],
-      "params": {
-        "C": 0.3
-      }
-    },
-    "research": {
-      "n": 100,
-      "score": 0.006539944392151959,
-      "excess_annual": 0.32961319736445877,
-      "t_stat": 1.1825994936752031,
-      "hit": 0.55,
-      "total_ret": 1.3388457981840016,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.2630366127193414,
-      "trades_per_period": 0.22
-    },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:52+00:00",
-    "ver": 2,
-    "created": "2026-11-24T02:02:29+00:00",
-    "holdout": {
-      "n": 26,
-      "score": 0.0037860134681360004,
-      "excess_annual": 0.1908150787940544,
-      "t_stat": 0.2908873782304226,
-      "hit": 0.46153846153846156,
-      "total_ret": -0.0002676967104422445,
-      "bench_ret": -0.03475092644005373,
-      "max_dd_vs_bench": -0.15201390836144035,
-      "trades_per_period": 0.23076923076923078
-    },
-    "holdout_asof": "2026-12-01",
-    "holdout_ver": 2
   },
   {
     "key": "6762e1996e",
@@ -543,17 +591,17 @@
     },
     "research": {
       "n": 100,
-      "score": 0.005511243817513849,
-      "excess_annual": 0.277766688402698,
-      "t_stat": 1.0968720171024182,
-      "hit": 0.58,
-      "total_ret": 1.1714378642895453,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.22272974219162278,
+      "score": 0.008035405317316556,
+      "excess_annual": 0.40498442799275447,
+      "t_stat": 1.5720159374623148,
+      "hit": 0.55,
+      "total_ret": 1.814580187120899,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.2796366748343858,
       "trades_per_period": 0.28
     },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:52+00:00",
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:25+00:00",
     "ver": 2,
     "created": "2026-11-17T02:02:26+00:00",
     "holdout": {
@@ -623,6 +671,52 @@
     "holdout_ver": 2
   },
   {
+    "key": "c9af65835e",
+    "name": "r261107_107",
+    "origin": "en vivo",
+    "exp": {
+      "name": "r261107_107",
+      "algo": "logit",
+      "features": [
+        "dd_252",
+        "ret_10",
+        "ret_5",
+        "sma200_gap",
+        "sma50_gap"
+      ],
+      "params": {
+        "C": 0.7720366861168032
+      }
+    },
+    "research": {
+      "n": 100,
+      "score": 0.0038228776398490454,
+      "excess_annual": 0.1926730330483919,
+      "t_stat": 0.8951668133736015,
+      "hit": 0.56,
+      "total_ret": 0.9349626643825837,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.3159960672627665,
+      "trades_per_period": 0.18
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:23+00:00",
+    "created": "2026-11-07T11:40:21+00:00",
+    "holdout": {
+      "n": 26,
+      "score": 0.0020670957499343045,
+      "excess_annual": 0.10418162579668895,
+      "t_stat": 0.33730546205918055,
+      "hit": 0.5769230769230769,
+      "total_ret": 0.07075882992933669,
+      "bench_ret": 0.02925426982356205,
+      "max_dd_vs_bench": -0.15160591640240983
+    },
+    "holdout_asof": "2026-10-30",
+    "status": "en competición",
+    "ver": 2
+  },
+  {
     "key": "9ccdcac3d7",
     "name": "claude_core_union_logit",
     "origin": "en vivo",
@@ -643,113 +737,19 @@
     },
     "research": {
       "n": 100,
-      "score": 0.004013713729201975,
-      "excess_annual": 0.20229117195177956,
-      "t_stat": 0.6946894249730485,
-      "hit": 0.55,
-      "total_ret": 0.824084136272508,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.2694948824872909,
-      "trades_per_period": 0.18
+      "score": 0.0033113668428345223,
+      "excess_annual": 0.16689288887885992,
+      "t_stat": 0.7919038637542102,
+      "hit": 0.56,
+      "total_ret": 0.8475777043973571,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.3159960672627662,
+      "trades_per_period": 0.16
     },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:59+00:00",
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:00:31+00:00",
     "ver": 2,
     "created": "2026-12-01T02:03:54+00:00"
-  },
-  {
-    "key": "c9af65835e",
-    "name": "r261107_107",
-    "origin": "en vivo",
-    "exp": {
-      "name": "r261107_107",
-      "algo": "logit",
-      "features": [
-        "dd_252",
-        "ret_10",
-        "ret_5",
-        "sma200_gap",
-        "sma50_gap"
-      ],
-      "params": {
-        "C": 0.7720366861168032
-      }
-    },
-    "research": {
-      "n": 100,
-      "score": 0.002967023303255728,
-      "excess_annual": 0.14953797448408868,
-      "t_stat": 0.5815604306161154,
-      "hit": 0.52,
-      "total_ret": 0.6774240418548712,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.2630366127193412,
-      "trades_per_period": 0.18
-    },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:49+00:00",
-    "created": "2026-11-07T11:40:21+00:00",
-    "holdout": {
-      "n": 26,
-      "score": 0.0020670957499343045,
-      "excess_annual": 0.10418162579668895,
-      "t_stat": 0.33730546205918055,
-      "hit": 0.5769230769230769,
-      "total_ret": 0.07075882992933669,
-      "bench_ret": 0.02925426982356205,
-      "max_dd_vs_bench": -0.15160591640240983
-    },
-    "holdout_asof": "2026-10-30",
-    "status": "en competición",
-    "ver": 2
-  },
-  {
-    "key": "10954495b4",
-    "name": "r261107_114",
-    "origin": "en vivo",
-    "exp": {
-      "name": "r261107_114",
-      "algo": "logit",
-      "features": [
-        "dd_252",
-        "mkt_ret_21",
-        "ret_10",
-        "sma200_gap",
-        "volz_21"
-      ],
-      "params": {
-        "C": 0.7720366861168032
-      }
-    },
-    "research": {
-      "n": 100,
-      "score": 0.002646269761295067,
-      "excess_annual": 0.13337199596927138,
-      "t_stat": 0.48966633238364377,
-      "hit": 0.6,
-      "total_ret": 0.579218181659789,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.31187160243272694,
-      "trades_per_period": 0.1
-    },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:02:49+00:00",
-    "created": "2026-11-07T11:40:55+00:00",
-    "holdout": {
-      "n": 26,
-      "score": 4.615197663618394e-05,
-      "excess_annual": 0.0023260596224636706,
-      "t_stat": 0.004704631048915334,
-      "hit": 0.4230769230769231,
-      "total_ret": -0.06555914414009578,
-      "bench_ret": -0.02661574680022538,
-      "max_dd_vs_bench": -0.2317004298741301,
-      "trades_per_period": 0.15384615384615385
-    },
-    "holdout_asof": "2026-11-12",
-    "status": "en competición",
-    "ver": 2,
-    "holdout_ver": 2
   },
   {
     "key": "735ec51d28",
@@ -944,84 +944,6 @@
     "status": "suspende examen"
   },
   {
-    "key": "33f5c58ce6",
-    "name": "r261202_295",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261202_295",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "rel_bench_21",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 2.721727767006257
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261124_145 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.02121381580054444,
-      "excess_annual": 1.06917631634744,
-      "t_stat": 2.498700139083099,
-      "hit": 0.61,
-      "total_ret": 6.873546687334072,
-      "bench_ret": 0.4289555795355424,
-      "max_dd_vs_bench": -0.3169546845234761,
-      "trades_per_period": 0.3
-    },
-    "data_asof": "2026-11-23",
-    "evaluated": "2026-12-02T05:17:24+00:00",
-    "ver": 2,
-    "created": "2026-12-02T05:17:24+00:00"
-  },
-  {
-    "key": "aa3ebfde6e",
-    "name": "r261202_148",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261202_148",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "ret_1",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 1.7493421719532927
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261124_50 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.02083352547745574,
-      "excess_annual": 1.0500096840637694,
-      "t_stat": 2.519263214502405,
-      "hit": 0.6,
-      "total_ret": 6.7417983020537555,
-      "bench_ret": 0.4289555795355424,
-      "max_dd_vs_bench": -0.3169546845234761,
-      "trades_per_period": 0.34
-    },
-    "data_asof": "2026-11-23",
-    "evaluated": "2026-12-02T05:11:26+00:00",
-    "ver": 2,
-    "created": "2026-12-02T05:11:26+00:00"
-  },
-  {
     "key": "ce320162ea",
     "name": "r261202_282",
     "origin": "búsqueda",
@@ -1096,44 +1018,6 @@
     "evaluated": "2026-11-24T05:15:21+00:00",
     "ver": 2,
     "created": "2026-11-24T05:15:21+00:00"
-  },
-  {
-    "key": "7031f7abcc",
-    "name": "r261202_168",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261202_168",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 2.6312451878394763
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261124_50 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.02036179512582381,
-      "excess_annual": 1.0262344743415202,
-      "t_stat": 2.45014777429151,
-      "hit": 0.61,
-      "total_ret": 6.376551454852918,
-      "bench_ret": 0.4289555795355424,
-      "max_dd_vs_bench": -0.3169546845234761,
-      "trades_per_period": 0.32
-    },
-    "data_asof": "2026-11-23",
-    "evaluated": "2026-12-02T05:12:17+00:00",
-    "ver": 2,
-    "created": "2026-11-24T05:07:43+00:00"
   },
   {
     "key": "477a486f97",
@@ -2481,95 +2365,6 @@
     "created": "2026-12-09T05:16:36+00:00"
   },
   {
-    "key": "dde1c1c3c6",
-    "name": "r261205_134",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261205_134",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "rel_bench_21",
-        "ret_126",
-        "volz_21",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 1.6306483723304392
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261202_79 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.01620283682858501,
-      "excess_annual": 0.8166229761606847,
-      "t_stat": 2.051416080671649,
-      "hit": 0.56,
-      "total_ret": 4.086709174908824,
-      "bench_ret": 0.4522083372400918,
-      "max_dd_vs_bench": -0.26094139167123065,
-      "trades_per_period": 0.2
-    },
-    "data_asof": "2026-11-27",
-    "evaluated": "2026-12-05T05:13:54+00:00",
-    "ver": 2,
-    "created": "2026-12-05T05:13:54+00:00",
-    "holdout": {
-      "n": 26,
-      "score": -0.00610359732315889,
-      "excess_annual": -0.30762130508720803,
-      "t_stat": -1.425263510488103,
-      "hit": 0.15384615384615385,
-      "total_ret": -0.1814101506952006,
-      "bench_ret": -0.03529358579726183,
-      "max_dd_vs_bench": -0.15513809705848636,
-      "trades_per_period": 0.19230769230769232
-    },
-    "holdout_asof": "2026-11-27",
-    "status": "suspende examen"
-  },
-  {
-    "key": "e1c881faa9",
-    "name": "r261209_139",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261209_139",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "ret_1",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 1.7493421719532927
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261202_148 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.016166501365054743,
-      "excess_annual": 0.8147916687987591,
-      "t_stat": 1.9707604792056514,
-      "hit": 0.56,
-      "total_ret": 4.050138010451775,
-      "bench_ret": 0.46923525970844016,
-      "max_dd_vs_bench": -0.3169546914723922,
-      "trades_per_period": 0.37
-    },
-    "data_asof": "2026-12-01",
-    "evaluated": "2026-12-09T05:13:31+00:00",
-    "ver": 2,
-    "created": "2026-12-09T05:13:31+00:00"
-  },
-  {
     "key": "7c7f0fd423",
     "name": "r261209_17",
     "origin": "búsqueda",
@@ -2647,5 +2442,237 @@
     "evaluated": "2026-12-08T05:04:07+00:00",
     "ver": 2,
     "created": "2026-12-02T05:09:17+00:00"
+  },
+  {
+    "key": "6be312eb23",
+    "name": "r261210_115",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261210_115",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_126",
+        "ret_21",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 2.205169853214166
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_282 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.015284346285526456,
+      "excess_annual": 0.7703310527905334,
+      "t_stat": 2.3545423479708765,
+      "hit": 0.53,
+      "total_ret": 4.30684348050849,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.24969333235800906,
+      "trades_per_period": 0.36
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:06:31+00:00",
+    "ver": 2,
+    "created": "2026-12-10T05:06:31+00:00",
+    "holdout": {
+      "n": 26,
+      "score": -0.0021049432138438274,
+      "excess_annual": -0.1060891379777289,
+      "t_stat": -0.3687514685957061,
+      "hit": 0.23076923076923078,
+      "total_ret": -0.09859159563267783,
+      "bench_ret": -0.037866760354902884,
+      "max_dd_vs_bench": -0.11805875841183,
+      "trades_per_period": 0.34615384615384615
+    },
+    "holdout_asof": "2026-12-02",
+    "status": "suspende examen"
+  },
+  {
+    "key": "e8150a2e19",
+    "name": "r261210_240",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261210_240",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_126",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 1.717791661233677
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_282 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.015284346285526456,
+      "excess_annual": 0.7703310527905334,
+      "t_stat": 2.3545423479708765,
+      "hit": 0.53,
+      "total_ret": 4.30684348050849,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.24969333235800906,
+      "trades_per_period": 0.36
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:10:41+00:00",
+    "ver": 2,
+    "created": "2026-12-10T05:10:41+00:00",
+    "holdout": {
+      "n": 26,
+      "score": -0.0021049432138438274,
+      "excess_annual": -0.1060891379777289,
+      "t_stat": -0.3687514685957061,
+      "hit": 0.23076923076923078,
+      "total_ret": -0.09859159563267783,
+      "bench_ret": -0.037866760354902884,
+      "max_dd_vs_bench": -0.11805875841183,
+      "trades_per_period": 0.34615384615384615
+    },
+    "holdout_asof": "2026-12-02",
+    "status": "suspende examen"
+  },
+  {
+    "key": "4765ddace1",
+    "name": "r261210_342",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261210_342",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_126",
+        "ret_21",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 2.829474221173714
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_282 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.015284346285526456,
+      "excess_annual": 0.7703310527905334,
+      "t_stat": 2.3545423479708765,
+      "hit": 0.53,
+      "total_ret": 4.30684348050849,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.24969333235800906,
+      "trades_per_period": 0.36
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:14:37+00:00",
+    "ver": 2,
+    "created": "2026-12-10T05:14:37+00:00",
+    "holdout": {
+      "n": 26,
+      "score": -0.0021049432138438274,
+      "excess_annual": -0.1060891379777289,
+      "t_stat": -0.3687514685957061,
+      "hit": 0.23076923076923078,
+      "total_ret": -0.09859159563267783,
+      "bench_ret": -0.037866760354902884,
+      "max_dd_vs_bench": -0.11805875841183,
+      "trades_per_period": 0.34615384615384615
+    },
+    "holdout_asof": "2026-12-02",
+    "status": "suspende examen"
+  },
+  {
+    "key": "d0a936093d",
+    "name": "r261210_196",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261210_196",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_1",
+        "ret_126",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 2.721727767006257
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_295 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.015143706084436881,
+      "excess_annual": 0.7632427866556188,
+      "t_stat": 2.324466042016227,
+      "hit": 0.53,
+      "total_ret": 4.227684154362095,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.24969333235800917,
+      "trades_per_period": 0.34
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:09:34+00:00",
+    "ver": 2,
+    "created": "2026-12-10T05:09:34+00:00"
+  },
+  {
+    "key": "e1c881faa9",
+    "name": "r261210_8",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261210_8",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "ret_1",
+        "ret_126",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 1.7493421719532927
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_148 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.014918005068323335,
+      "excess_annual": 0.7518674554434961,
+      "t_stat": 2.2971794052080914,
+      "hit": 0.53,
+      "total_ret": 4.120543094638314,
+      "bench_ret": 0.48273179944827915,
+      "max_dd_vs_bench": -0.27555415639136194,
+      "trades_per_period": 0.36
+    },
+    "data_asof": "2026-12-02",
+    "evaluated": "2026-12-10T05:01:11+00:00",
+    "ver": 2,
+    "created": "2026-12-09T05:13:31+00:00"
   }
 ]
