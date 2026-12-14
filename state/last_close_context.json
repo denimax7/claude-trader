@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "performance": {
-    "equity_eur": 164.0015,
-    "return_pct": -0.1799925,
-    "bench_eur": 197.6969,
-    "bench_return_pct": -0.011515500000000012,
+    "equity_eur": 163.0513,
+    "return_pct": -0.18474350000000006,
+    "bench_eur": 196.875,
+    "bench_return_pct": -0.015625,
     "cash_eur": 0.0,
     "n_positions": 2
   },
@@ -17,7 +17,7 @@
       "entry_fx": 1.0806137323379517,
       "cost_eur": 83.58657427913218,
       "entry_prob": 0.6139,
-      "last_price_usd": 39.334999084472656
+      "last_price_usd": 37.8849983215332
     },
     "NOC": {
       "shares": 0.15513162360961963,
@@ -26,16 +26,16 @@
       "entry_fx": 1.0806137323379517,
       "cost_eur": 83.58657427913218,
       "entry_prob": 0.5371,
-      "last_price_usd": 565.75
+      "last_price_usd": 575.8250122070312
     }
   },
   "targets": {
     "SLV": {
-      "prob": 0.628,
+      "prob": 0.619,
       "weight": 0.5
     },
     "NOC": {
-      "prob": 0.537,
+      "prob": 0.535,
       "weight": 0.5
     }
   },
@@ -43,99 +43,99 @@
   "champion_model": "claude_dd_reversal_logit",
   "signal_mode": "modelo · preferencia defensa: NOC",
   "top_features": {
-    "dd_252": 0.34490615201497093,
-    "sma20_gap": 0.2728687438181497,
-    "sma200_gap": 0.17775980461727262,
-    "ret_10": 0.17026705684061122,
-    "rsi_14": 0.03414312772027062,
-    "ret_5": 5.511498872496081e-05
+    "dd_252": 0.33867708201392716,
+    "sma20_gap": 0.2704647326678791,
+    "sma200_gap": 0.17993660919480836,
+    "ret_10": 0.1635169350682092,
+    "rsi_14": 0.04544306654629609,
+    "ret_5": 0.001961574508880085
   },
   "model_scores": {
     "r261107_114": {
-      "score": -0.0005023800450871756,
-      "hit": 0.4365079365079365,
-      "auc": 0.5217635862711811,
+      "score": -0.00045949374966060253,
+      "hit": 0.43253968253968256,
+      "auc": 0.5249943204365445,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:56+00:00"
+      "evaluated_at": "2026-12-14T20:29:58+00:00"
     },
     "r261107_107": {
-      "score": 0.002353649477651107,
+      "score": 0.002271288484975961,
       "hit": 0.4642857142857143,
-      "auc": 0.521956243114131,
+      "auc": 0.5250070441338961,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:56+00:00"
+      "evaluated_at": "2026-12-14T20:29:58+00:00"
     },
     "claude_lgbm_shallow_dd": {
-      "score": -0.0020773640344658294,
-      "hit": 0.42063492063492064,
-      "auc": 0.5034749210567846,
+      "score": -0.002852710327523794,
+      "hit": 0.42857142857142855,
+      "auc": 0.5038238398569636,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:57+00:00"
+      "evaluated_at": "2026-12-14T20:29:59+00:00"
     },
     "claude_dd_reversal_logit": {
-      "score": 0.002506034909337287,
-      "hit": 0.4642857142857143,
-      "auc": 0.5192820923897413,
+      "score": 0.00203825863304615,
+      "hit": 0.4523809523809524,
+      "auc": 0.5224836952272489,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:57+00:00"
+      "evaluated_at": "2026-12-14T20:30:00+00:00"
     },
     "claude_lgbm_shallow_nomkt": {
-      "score": -0.006137452707851654,
+      "score": -0.008081923865941922,
       "hit": 0.39285714285714285,
-      "auc": 0.4878172661828061,
+      "auc": 0.4911897615911039,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:58+00:00"
+      "evaluated_at": "2026-12-14T20:30:01+00:00"
     },
     "auto_20261128_2": {
-      "score": 0.0024346934573815796,
+      "score": 0.0016190891288886632,
       "hit": 0.44047619047619047,
-      "auc": 0.5036117166333096,
+      "auc": 0.5093234275354087,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:58+00:00"
+      "evaluated_at": "2026-12-14T20:30:01+00:00"
     },
     "claude_core_union_logit": {
-      "score": 0.0025850425001949216,
+      "score": 0.002484038083411777,
       "hit": 0.46825396825396826,
-      "auc": 0.5205820190879606,
+      "auc": 0.5236692118978741,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:58+00:00"
+      "evaluated_at": "2026-12-14T20:30:02+00:00"
     },
     "r261204_31": {
-      "score": -0.0037715880308575606,
-      "hit": 0.4880952380952381,
-      "auc": 0.4826146096200844,
+      "score": -0.004073690262776524,
+      "hit": 0.47619047619047616,
+      "auc": 0.4847042717693242,
       "n_days": 126,
-      "evaluated_at": "2026-12-11T20:25:59+00:00"
+      "evaluated_at": "2026-12-14T20:30:02+00:00"
     }
   },
   "live_metrics": {
-    "n": 740,
-    "hit_rate": 0.48783783783783785,
+    "n": 777,
+    "hit_rate": 0.4877734877734878,
     "calibration": {
       "(0.0, 0.45]": {
-        "n": 76,
-        "beat_rate": 0.526
+        "n": 83,
+        "beat_rate": 0.506
       },
       "(0.45, 0.5]": {
-        "n": 343,
-        "beat_rate": 0.539
+        "n": 367,
+        "beat_rate": 0.54
       },
       "(0.5, 0.55]": {
-        "n": 262,
-        "beat_rate": 0.557
+        "n": 267,
+        "beat_rate": 0.554
       },
       "(0.55, 0.6]": {
         "n": 44,
         "beat_rate": 0.364
       },
       "(0.6, 1.0]": {
-        "n": 15,
-        "beat_rate": 0.2
+        "n": 16,
+        "beat_rate": 0.188
       }
     },
-    "sel_n": 39,
-    "sel_hit_rate": 0.5384615384615384,
-    "sel_excess": -0.003957948717948718
+    "sel_n": 41,
+    "sel_hit_rate": 0.5365853658536586,
+    "sel_excess": -0.002910487804878048
   },
   "recent_closed": [
     {
@@ -285,16 +285,16 @@
   ],
   "headlines": {
     "NOC": [
-      "2026-12-11 RTX vs NOC: which defense stock offers better value",
-      "2026-12-11 Northrop Grumman (NOC) Marks 75 Years On The NYSE",
-      "2026-12-10 The 2 Problems Both AI and Defense Stocks Have",
-      "2026-12-10 Red Hot Aerospace & Defense Industries: Vinson & Elkins Partner Sebastian Tiller, Live at Nasdaq"
+      "2026-12-14 Can Dreadnought Launcher Production Support Northrop Grumman's Growth?",
+      "2026-12-14 Can RKLB's HASTE Mission Expand Its Missile Defense Launch Business?",
+      "2026-12-14 General Dynamics Stock And Other Defense Shares In Focus As Pentagon Spending Stays Front And Center",
+      "2026-12-12 Northrop Grumman (NOC) Stock Trades At A Discount To Fair Value"
     ],
     "SLV": [
+      "2026-12-14 What Role Should SLV Play After Its 39% Drop?",
+      "2026-12-14 Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
       "2026-12-11 Silver Prices Today: What Investors Need to Know About Silver’s Latest Move",
-      "2026-12-11 Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs",
-      "2026-12-11 Does Holding SLV Beside Stocks Lower Your Risk?",
-      "2026-12-10 The ‘Precious’ Metals That Trade More Like Factory Stocks Than Safe Havens"
+      "2026-12-11 Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs"
     ]
   },
   "lessons": "do débil). Los que llevan mkt_sma200_gap aprueban 1 de 19. Hoy el campeón en vivo es un modelo que suspende el examen.\n- **2026-11-24** · Hecho (3 casos: 11-nov, 17-nov, 23/24-nov): cada vez que el campeón cruza min_edge por ≤0,0003 se dispara una ida y vuelta benchmark→señal→benchmark en 1-2 días. El 24-nov costó 4 operaciones (~4,5 €) más −9,4 € por un stop de NVDA ejecutado al −8,2 % (el stop del 6 % solo se revisa 3 veces al día). Sin histéresis, el cambio de modo convierte el ruido del score en pérdidas.\n- **2026-11-21** · Hecho (16-20 nov): la exploración semanal puede generar una 'variante' idéntica al campeón (auto_20261121_1 = momentum_logit, mismas variables y C). Revisar cada sábado que las variantes nuevas difieran del original antes de dejarlas competir.\n- **2026-11-21** · Matiza la lección del 14-nov sobre lgbm (1 caso, hipótesis): claude_lgbm_shallow_dd, un lgbm de profundidad 2 sobre 6 variables robustas, aprueba el examen (+0,41 %/sem, t=+0,36), mientras todos los lgbm profundos con 22-23 variables suspenden. El problema no era el algoritmo sino la profundidad y el número de variables; aun así rota el doble que los logit (0,38 vs ~0,15 operaciones/periodo).\n- **2026-11-21** · Hipótesis (replay 20→21-nov): la mejor celda de la rejilla de estrategia depende del campeón con el que se calcula. Con r261107_114 salía top_k=4/min_prob=0,53 (t=+2,41); un día después, con momentum_logit (que suspende el examen, t=−1,29), sale top_k=1/min_prob=0,53 (t=+1,92). Mientras el campeón cambie por ruido, la rejilla no es evidencia estable para ajustar la estrategia: exigir que la misma celda gane con ≥2 campeones distintos.\n- **2026-11-20** · Hipótesis (20-nov, 222 predicciones en vivo pero muy correlacionadas: 2 semanas, un solo régimen): durante la corrección por la venta de IA la calibración en vivo se ha invertido. Con p>0,60 se bate al índice el 18 % de las veces (n=11) y con p≤0,45 el 71 % (n=35). Las probabilidades altas del momentum no son fiables cuando el mercado castiga a los líderes; hay que revisar si se mantiene al salir de la corrección.\n- **2026-11-18** · Hecho (7-18 nov): 19 operaciones en 8 sesiones costaron 21,91 € de comisiones (11 % del capital), más que toda la distancia con SPY (20,5 €). Segundo caso de ida y vuelta por cruzar min_edge un solo día (17→18 nov: SMH y SLV, 4 operaciones). Agravante: en modo benchmark no se aplican keep_rank/keep_prob, así que se venden activos que siguen en el top del ranking. La hipótesis del 11-nov (falta de histéresis en el cambio de modo) pasa a 2 casos.\n- **2026-11-14** · Hipótesis (replay 14-nov, 10 exámenes): las variantes que ganan la búsqueda apoyándose en variables de régimen (mkt_sma200_gap, mkt_vol_21) más xs_rank_126 con C alto (~4,4) suspenden el examen final 7 de 7 veces (t entre −0,2 y −2,1). Las que lo aprueban (3 familias distintas) se basan en dd_252, sma200_gap y ret_10 con C≈0,8. Un t>2 en la búsqueda no basta: mirar qué variables lo sostienen.\n- **2026-11-14** · Hecho (semana 9-13 nov): 10 operaciones en 4 sesiones costaron 11,50 € de comisiones (5,75 % de la cartera) y explican ~94 % de los 12,2 € de distancia con SPY. Las decisiones de precio fueron casi neutras (P&L realizado bruto ≈ −1,3 €). Con 1 € fijo por operación, el control de la rotación pesa más que la calidad de la señal.\n- **2026-11-11** · Hipótesis (1 caso, 11-nov): un campeón que supera min_edge un solo día dispara una rotación completa de ida y vuelta (8 operaciones, ~9 € ≈4,6 % de la cartera en 2 días), con un modelo que el replay suspendía (t=-0,70). Sin histéresis en el cambio de modo o campeón, el ruido del ranking se convierte en comisiones.\n- **2026-11-10** · Hipótesis (4 días, 4 cambios de campeón): el ranking walk-forward en vivo de 126 días cambia de campeón con diferencias de ±0,001-0,003, del orden del ruido. Un cambio de campeón no es por sí solo evidencia de ventaja: hay que contrastarlo con el replay (p. ej. auto_20261107_4 fue campeón el 10-nov con t=-0,64 en el replay).\n"
