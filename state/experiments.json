@@ -153,7 +153,7 @@
       "bench_ret": 0.02925426982356205,
       "max_dd_vs_bench": -0.16247538115872773
     },
-    "last_score": -0.00046
+    "last_score": -0.00097
   },
   {
     "name": "r261107_107",
@@ -192,7 +192,7 @@
       "bench_ret": 0.02925426982356205,
       "max_dd_vs_bench": -0.15160591640240983
     },
-    "last_score": 0.00227
+    "last_score": 0.00168
   },
   {
     "name": "r261108_2",
@@ -409,7 +409,7 @@
       "n_days": 126,
       "evaluated_at": "2026-11-16T20:26:20+00:00"
     },
-    "last_score": -0.00285
+    "last_score": -0.00277
   },
   {
     "name": "auto_20261121_1",
@@ -466,7 +466,7 @@
       "n_days": 126,
       "evaluated_at": "2026-11-23T20:26:54+00:00"
     },
-    "last_score": 0.00204
+    "last_score": 0.00195
   },
   {
     "name": "claude_lgbm_shallow_nomkt",
@@ -491,7 +491,7 @@
     },
     "created_by": "claude",
     "rationale": "claude_lgbm_shallow_dd es el primer lgbm que aprueba el examen final (+0,41 %/semana, t=+0,36) frente a todos los lgbm profundos que suspenden, pero rota más que los logit (0,38 operaciones/periodo en el examen) y depende de mkt_ret_21, una variable de régimen. Variante controlada: mismo árbol de profundidad 2, sin mkt_ret_21 (se sustituye por vol_63, control de riesgo por activo), con rsi_14 para captar no linealidad de sobrecompra/sobreventa y más regularización (min_child_samples 400, lambda 30) para bajar la rotación. Espero trades_per_period < 0,3 y examen aprobado; si suspende, la ventaj",
-    "status": "activo",
+    "status": "retirado",
     "created": "2026-11-23T20:26:55+00:00",
     "first_eval": {
       "score": -0.0019926489624925254,
@@ -500,7 +500,7 @@
       "n_days": 126,
       "evaluated_at": "2026-11-23T20:26:55+00:00"
     },
-    "last_score": -0.00808
+    "last_score": -0.00825
   },
   {
     "name": "r261125_123",
@@ -576,7 +576,7 @@
       "n_days": 126,
       "evaluated_at": "2026-11-28T07:00:50+00:00"
     },
-    "last_score": 0.00162
+    "last_score": -0.00033
   },
   {
     "name": "claude_core_union_logit",
@@ -603,7 +603,7 @@
       "n_days": 126,
       "evaluated_at": "2026-11-30T20:28:07+00:00"
     },
-    "last_score": 0.00248
+    "last_score": 0.00184
   },
   {
     "name": "claude_core_vol_logit",
@@ -717,7 +717,7 @@
       "max_dd_vs_bench": -0.12154861409703721,
       "trades_per_period": 0.34615384615384615
     },
-    "last_score": -0.00407
+    "last_score": -0.00375
   },
   {
     "name": "r261214_17",
@@ -758,6 +758,7 @@
       "bench_ret": -0.03824315368148101,
       "max_dd_vs_bench": -0.10266013348879399,
       "trades_per_period": 0.2692307692307692
-    }
+    },
+    "last_score": -0.0036
   }
 ]
