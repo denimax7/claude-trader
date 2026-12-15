@@ -994,44 +994,6 @@
     "status": "suspende examen"
   },
   {
-    "key": "ac266b5be4",
-    "name": "r261124_158",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261124_158",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "rel_bench_21",
-        "ret_126",
-        "ret_5",
-        "xs_rank_126"
-      ],
-      "params": {
-        "C": 1.7918107170284627
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261124_145 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.020422927976506557,
-      "excess_annual": 1.0293155700159304,
-      "t_stat": 2.387329378340955,
-      "hit": 0.62,
-      "total_ret": 6.344702924534904,
-      "bench_ret": 0.4530396323424115,
-      "max_dd_vs_bench": -0.3169546150067182,
-      "trades_per_period": 0.28
-    },
-    "data_asof": "2026-11-16",
-    "evaluated": "2026-11-24T05:15:21+00:00",
-    "ver": 2,
-    "created": "2026-11-24T05:15:21+00:00"
-  },
-  {
     "key": "477a486f97",
     "name": "r261202_227",
     "origin": "búsqueda",
@@ -2456,57 +2418,6 @@
     "created": "2026-12-02T05:09:17+00:00"
   },
   {
-    "key": "bf62fc3467",
-    "name": "r261212_86",
-    "origin": "búsqueda",
-    "exp": {
-      "name": "r261212_86",
-      "algo": "logit",
-      "features": [
-        "mkt_ret_21",
-        "mkt_sma200_gap",
-        "mkt_vol_21",
-        "rel_bench_21",
-        "ret_126",
-        "xs_rank_126",
-        "xs_rank_21"
-      ],
-      "params": {
-        "C": 1.6306483723304392
-      },
-      "created_by": "investigación",
-      "rationale": "Mutación de r261202_184 encontrada por replay histórico."
-    },
-    "research": {
-      "n": 100,
-      "score": 0.015551222914251173,
-      "excess_annual": 0.7837816348782591,
-      "t_stat": 1.973862852594321,
-      "hit": 0.57,
-      "total_ret": 3.8379844558716965,
-      "bench_ret": 0.47414878865585774,
-      "max_dd_vs_bench": -0.26094139167123076,
-      "trades_per_period": 0.2
-    },
-    "data_asof": "2026-12-04",
-    "evaluated": "2026-12-12T05:05:42+00:00",
-    "ver": 2,
-    "created": "2026-12-12T05:05:42+00:00",
-    "holdout": {
-      "n": 26,
-      "score": -0.012007655558662091,
-      "excess_annual": -0.6051858401565694,
-      "t_stat": -1.1961890053066202,
-      "hit": 0.11538461538461539,
-      "total_ret": -0.3158479176819242,
-      "bench_ret": -0.041066410186936686,
-      "max_dd_vs_bench": -0.25165973923248675,
-      "trades_per_period": 0.34615384615384615
-    },
-    "holdout_asof": "2026-12-04",
-    "status": "suspende examen"
-  },
-  {
     "key": "2d5cf09748",
     "name": "r261212_74",
     "origin": "búsqueda",
@@ -2709,5 +2620,83 @@
     },
     "holdout_asof": "2026-12-02",
     "status": "suspende examen"
+  },
+  {
+    "key": "7175b3f30a",
+    "name": "r261215_76",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261215_76",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_126",
+        "ret_5",
+        "sma50_gap",
+        "volz_21",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 1.0389828430196948
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_79 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.014981640152323552,
+      "excess_annual": 0.7550746636771071,
+      "t_stat": 1.9147854540107931,
+      "hit": 0.54,
+      "total_ret": 3.702268865927655,
+      "bench_ret": 0.4621696728998532,
+      "max_dd_vs_bench": -0.26726546750833724,
+      "trades_per_period": 0.34
+    },
+    "data_asof": "2026-12-07",
+    "evaluated": "2026-12-15T05:06:22+00:00",
+    "ver": 2,
+    "created": "2026-12-15T05:06:22+00:00"
+  },
+  {
+    "key": "350d443636",
+    "name": "r261215_214",
+    "origin": "búsqueda",
+    "exp": {
+      "name": "r261215_214",
+      "algo": "logit",
+      "features": [
+        "mkt_ret_21",
+        "mkt_sma200_gap",
+        "rel_bench_21",
+        "ret_126",
+        "ret_5",
+        "xs_rank_126",
+        "xs_rank_21"
+      ],
+      "params": {
+        "C": 1.6306483723304392
+      },
+      "created_by": "investigación",
+      "rationale": "Mutación de r261202_79 encontrada por replay histórico."
+    },
+    "research": {
+      "n": 100,
+      "score": 0.014877401120181705,
+      "excess_annual": 0.7498210164571579,
+      "t_stat": 1.9205047932718853,
+      "hit": 0.56,
+      "total_ret": 3.6722368307952253,
+      "bench_ret": 0.4621696728998532,
+      "max_dd_vs_bench": -0.29204150850482347,
+      "trades_per_period": 0.3
+    },
+    "data_asof": "2026-12-07",
+    "evaluated": "2026-12-15T05:16:12+00:00",
+    "ver": 2,
+    "created": "2026-12-15T05:16:12+00:00"
   }
 ]
