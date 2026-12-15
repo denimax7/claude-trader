@@ -718,5 +718,46 @@
       "trades_per_period": 0.34615384615384615
     },
     "last_score": -0.00407
+  },
+  {
+    "name": "r261214_17",
+    "algo": "logit",
+    "features": [
+      "mkt_ret_21",
+      "mkt_sma200_gap",
+      "ret_126",
+      "ret_5",
+      "xs_rank_126",
+      "xs_rank_21"
+    ],
+    "params": {
+      "C": 1.3353022908130978
+    },
+    "created_by": "investigación",
+    "rationale": "Mutación de r261202_227 encontrada por replay histórico.",
+    "status": "activo",
+    "created": "2026-12-15T02:15:36+00:00",
+    "research": {
+      "n": 100,
+      "score": 0.014775869881368118,
+      "excess_annual": 0.7447038420209531,
+      "t_stat": 1.9018106763831557,
+      "hit": 0.53,
+      "total_ret": 3.6241824781861576,
+      "bench_ret": 0.4621700206686741,
+      "max_dd_vs_bench": -0.2920414877507792,
+      "trades_per_period": 0.36
+    },
+    "holdout": {
+      "n": 26,
+      "score": 0.005705466301559084,
+      "excess_annual": 0.28755550159857785,
+      "t_stat": 0.46120529287618234,
+      "hit": 0.2692307692307692,
+      "total_ret": 0.0677136200877324,
+      "bench_ret": -0.03824315368148101,
+      "max_dd_vs_bench": -0.10266013348879399,
+      "trades_per_period": 0.2692307692307692
+    }
   }
 ]
