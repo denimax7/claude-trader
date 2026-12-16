@@ -11,7 +11,7 @@
       "entry_fx": 1.0706638097763062,
       "cost_eur": 80.14565705406743,
       "entry_prob": null,
-      "last_price_usd": 69.63999938964844
+      "last_price_usd": 70.08999633789062
     },
     "SPY": {
       "shares": 0.12282310114581912,
@@ -20,7 +20,7 @@
       "entry_fx": 1.0706638097763062,
       "cost_eur": 80.14565705406743,
       "entry_prob": null,
-      "last_price_usd": 689.3499755859375
+      "last_price_usd": 697.655029296875
     }
   },
   "bench_shares": 0.3021705881954889,

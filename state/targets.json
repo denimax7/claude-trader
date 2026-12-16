@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-15",
-  "created": "2026-12-15T20:28:59+00:00",
+  "date": "2026-12-16",
+  "created": "2026-12-16T20:27:03+00:00",
   "model": "claude_dd_reversal_logit",
-  "mode": "sin ventaja suficiente para pagar comisiones (score +0.0020 ≤ +0.0020) → benchmark · preferencia defensa: ITA",
+  "mode": "modelo",
   "weights": {
-    "ITA": 0.5,
-    "SPY": 0.5
+    "SLV": 0.5,
+    "NVDA": 0.5
   },
   "probs": {
-    "SLV": 0.6261,
-    "NVDA": 0.5587,
-    "SMH": 0.5584,
-    "GOOGL": 0.546,
-    "GLD": 0.5375,
-    "PLTR": 0.5337,
-    "NOC": 0.5309,
-    "USO": 0.521,
-    "META": 0.5207,
-    "XLK": 0.5173,
-    "EEM": 0.5082,
-    "MSFT": 0.4971
+    "SLV": 0.6308,
+    "NVDA": 0.5597,
+    "SMH": 0.5594,
+    "GOOGL": 0.5406,
+    "GLD": 0.5406,
+    "PLTR": 0.536,
+    "NOC": 0.532,
+    "USO": 0.5269,
+    "META": 0.5195,
+    "XLK": 0.5172,
+    "EEM": 0.5077,
+    "MSFT": 0.5018
   },
-  "executed": true,
-  "executed_at": "2026-12-16T14:26:09+00:00"
+  "executed": false
 }
