@@ -2,7 +2,7 @@
   "created": "2026-11-07T11:08:28+00:00",
   "start_date": "2026-11-07",
   "capital_eur": 200.0,
-  "cash_eur": 0.0,
+  "cash_eur": 84.56397936080894,
   "positions": {
     "SLV": {
       "shares": 2.142819997773513,
@@ -11,18 +11,9 @@
       "entry_fx": 1.0698620080947876,
       "cost_eur": 77.73553983099048,
       "entry_prob": 0.6308,
-      "last_price_usd": 38.83000183105469
-    },
-    "NVDA": {
-      "shares": 0.6657786896487896,
-      "entry_price_usd": 123.12152755737304,
-      "entry_date": "2026-12-17",
-      "entry_fx": 1.0698620080947876,
-      "cost_eur": 77.73553983099048,
-      "entry_prob": 0.5597,
-      "last_price_usd": 135.26100158691406
+      "last_price_usd": 39.3650016784668
     }
   },
   "bench_shares": 0.3021705881954889,
-  "realized_pnl_eur": -44.52892033801906
+  "realized_pnl_eur": -37.700480808200595
 }
