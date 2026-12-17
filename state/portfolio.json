@@ -4,25 +4,25 @@
   "capital_eur": 200.0,
   "cash_eur": 0.0,
   "positions": {
-    "ITA": {
-      "shares": 1.18816143033766,
-      "entry_price_usd": 71.2105905532837,
-      "entry_date": "2026-12-16",
-      "entry_fx": 1.0706638097763062,
-      "cost_eur": 80.14565705406743,
-      "entry_prob": null,
-      "last_price_usd": 70.08999633789062
+    "SLV": {
+      "shares": 2.142819997773513,
+      "entry_price_usd": 38.254118110656734,
+      "entry_date": "2026-12-17",
+      "entry_fx": 1.0698620080947876,
+      "cost_eur": 77.73553983099048,
+      "entry_prob": 0.6308,
+      "last_price_usd": 38.23500061035156
     },
-    "SPY": {
-      "shares": 0.12282310114581912,
-      "entry_price_usd": 688.8742943115234,
-      "entry_date": "2026-12-16",
-      "entry_fx": 1.0706638097763062,
-      "cost_eur": 80.14565705406743,
-      "entry_prob": null,
-      "last_price_usd": 697.655029296875
+    "NVDA": {
+      "shares": 0.6657786896487896,
+      "entry_price_usd": 123.12152755737304,
+      "entry_date": "2026-12-17",
+      "entry_fx": 1.0698620080947876,
+      "cost_eur": 77.73553983099048,
+      "entry_prob": 0.5597,
+      "last_price_usd": 123.05999755859375
     }
   },
   "bench_shares": 0.3021705881954889,
-  "realized_pnl_eur": -39.70868589186516
+  "realized_pnl_eur": -44.52892033801906
 }
