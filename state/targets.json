@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "created": "2026-12-17T20:25:33+00:00",
+  "date": "2026-12-18",
+  "created": "2026-12-18T20:28:37+00:00",
   "model": "claude_dd_reversal_logit",
   "mode": "modelo",
   "weights": {
@@ -8,19 +8,18 @@
     "NVDA": 0.5
   },
   "probs": {
-    "SLV": 0.6463,
-    "NVDA": 0.5786,
-    "SMH": 0.5778,
-    "GLD": 0.548,
-    "GOOGL": 0.5458,
-    "NOC": 0.5422,
-    "PLTR": 0.5341,
-    "XLK": 0.526,
-    "USO": 0.5199,
-    "EEM": 0.5112,
-    "META": 0.5106,
-    "MSFT": 0.5027
+    "SLV": 0.6444,
+    "NVDA": 0.5644,
+    "SMH": 0.562,
+    "GLD": 0.5498,
+    "NOC": 0.5426,
+    "GOOGL": 0.541,
+    "PLTR": 0.5249,
+    "USO": 0.519,
+    "XLK": 0.5167,
+    "EEM": 0.5046,
+    "META": 0.5044,
+    "MSFT": 0.4982
   },
-  "executed": true,
-  "executed_at": "2026-12-18T14:27:45+00:00"
+  "executed": false
 }
